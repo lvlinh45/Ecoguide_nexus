@@ -7,6 +7,7 @@ import { ProcessSection } from "@/components/sections/ProcessSection";
 import { ProjectsGridSection } from "@/components/sections/ProjectsGridSection";
 import { ServiceOrderDialog } from "@/components/sections/ServiceOrderDialog";
 import { ServicesSection } from "@/components/sections/ServicesSection";
+import { VideoShowcaseSection } from "@/components/sections/VideoShowcaseSection";
 import { Separator } from "@/components/ui/separator";
 import { DEFAULT_NEXUS_CONFIG } from "@/data/nexusDefaults";
 import { NEXUS_SERVICE_CATALOG } from "@/data/nexusServices";
@@ -67,6 +68,9 @@ export function App() {
       />
       <main className="flex-1">
         <HeroSection config={config} onOpenOrder={handleOpenDefaultOrder} />
+        <Separator />
+        <VideoShowcaseSection />
+        <Separator />
         <ServicesSection onSelectService={setSelectedService} />
         <Separator />
         <ProjectsGridSection

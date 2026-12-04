@@ -109,6 +109,9 @@ export const DEFAULT_NEXUS_CONFIG: NexusPortalConfig = {
   ],
 };
 
+export const NEXUS_INTRO_VIDEO_URL =
+  "https://pub-5874dbc28b614448bc6b7c5999ebe0de.r2.dev/Video_NEXUS_optimized.mp4";
+
 export const NEXUS_STATS = [
   { label: "CLB Nòng cốt giai đoạn 1", value: "04 CLB" },
   { label: "Nhân lực huy động năm 1", value: "24 – 32 SV" },
