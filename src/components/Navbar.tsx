@@ -9,6 +9,7 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
+  { href: "#video", label: "Giới thiệu" },
   { href: "#services", label: "Dịch vụ & Giá" },
   { href: "#projects", label: "4 CLB" },
   { href: "#process", label: "Quy trình" },
