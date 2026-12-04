@@ -18,8 +18,11 @@ export function VideoShowcaseSection() {
         <CardContent className="p-2 sm:p-3">
           <div className="relative overflow-hidden rounded-xl bg-black">
             <video
+              autoPlay
+              muted
+              loop
               controls
-              preload="metadata"
+              preload="auto"
               playsInline
               width="100%"
               className="block w-full aspect-video object-contain bg-black"
